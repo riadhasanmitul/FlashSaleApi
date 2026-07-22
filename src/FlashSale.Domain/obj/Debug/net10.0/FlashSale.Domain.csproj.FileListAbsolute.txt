@@ -1,0 +1,11 @@
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/bin/Debug/net10.0/FlashSale.Domain.deps.json
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/bin/Debug/net10.0/FlashSale.Domain.dll
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/bin/Debug/net10.0/FlashSale.Domain.pdb
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/obj/Debug/net10.0/FlashSale.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/obj/Debug/net10.0/FlashSale.Domain.AssemblyInfoInputs.cache
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/obj/Debug/net10.0/FlashSale.Domain.AssemblyInfo.cs
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/obj/Debug/net10.0/FlashSale.Domain.csproj.CoreCompileInputs.cache
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/obj/Debug/net10.0/FlashSale.Domain.dll
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/obj/Debug/net10.0/refint/FlashSale.Domain.dll
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/obj/Debug/net10.0/FlashSale.Domain.pdb
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Domain/obj/Debug/net10.0/ref/FlashSale.Domain.dll

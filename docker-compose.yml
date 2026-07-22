@@ -1,0 +1,77 @@
+services:
+  # ---------------------------------------------------------------------------
+  # 1. SQL Server Database Container
+  # ---------------------------------------------------------------------------
+  flashsale-db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: flashsale-db
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong@Password123
+      - MSSQL_PID=Developer
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P 'YourStrong@Password123' -C -Q 'SELECT 1' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - flashsale-network
+
+  # ---------------------------------------------------------------------------
+  # 2. Redis Cache Container
+  # ---------------------------------------------------------------------------
+  flashsale-redis:
+    image: redis:7-alpine
+    container_name: flashsale-redis
+    ports:
+      - "6380:6379"  # Mapped to host port 6380 to avoid conflicts with local host Redis
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    networks:
+      - flashsale-network
+
+  # ---------------------------------------------------------------------------
+  # 3. ASP.NET Core Flash Sale API Container
+  # ---------------------------------------------------------------------------
+  flashsale-api:
+    image: flashsale-api:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: flashsale-api
+    ports:
+      - "5000:8080"  # Mapped to host port 5000 to avoid conflicts with host port 8080
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=flashsale-db,1433;Database=FlashSaleDb;User Id=sa;Password=YourStrong@Password123;TrustServerCertificate=True;Encrypt=False;
+      - ConnectionStrings__Redis=flashsale-redis:6379,abortConnect=false
+      - JwtSettings__Secret=SUPER_SECRET_KEY_FOR_FLASH_SALE_API_DEVELOPMENT_2026!
+      - JwtSettings__Issuer=FlashSaleApi
+      - JwtSettings__Audience=FlashSaleClients
+      - JwtSettings__ExpirationInMinutes=120
+    depends_on:
+      flashsale-db:
+        condition: service_healthy
+      flashsale-redis:
+        condition: service_healthy
+    networks:
+      - flashsale-network
+
+# -----------------------------------------------------------------------------
+# Persistent Volumes & Private Bridge Network Configuration
+# -----------------------------------------------------------------------------
+volumes:
+  sqlserver_data:
+    driver: local
+
+networks:
+  flashsale-network:
+    driver: bridge

@@ -1,0 +1,15 @@
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/bin/Debug/net10.0/FlashSale.Application.deps.json
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/bin/Debug/net10.0/FlashSale.Application.dll
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/bin/Debug/net10.0/FlashSale.Application.pdb
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/bin/Debug/net10.0/FlashSale.Domain.dll
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/bin/Debug/net10.0/FlashSale.Domain.pdb
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/FlashSale.Application.csproj.AssemblyReference.cache
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/FlashSale.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/FlashSale.Application.AssemblyInfoInputs.cache
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/FlashSale.Application.AssemblyInfo.cs
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/FlashSale.Application.csproj.CoreCompileInputs.cache
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/FlashSal.BCB0034F.Up2Date
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/FlashSale.Application.dll
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/refint/FlashSale.Application.dll
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/FlashSale.Application.pdb
+/home/riad/dotnet/FlashSaleApi/src/FlashSale.Application/obj/Debug/net10.0/ref/FlashSale.Application.dll
